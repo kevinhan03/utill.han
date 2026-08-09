@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+.venv/
+venv/
+
+# Google service-account keys — never commit these
+*service-account*.json
+credentials/
